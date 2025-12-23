@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Huellas de Pan</title>
+    <link rel="shortcut icon" href="media/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles/contacto.css">
+    <meta name="description" content="Página web de panadería pastelería llamada Huellas de Pan">
+    <meta name="keywords" content="Pan, panadería, pastel, pasteles, pasteleria, repostería, Granada, negocio, tradicional, artesanal">
+    <meta name="author" content="Ariadna Avila Villegas">
+    <meta name="copyright" content="Huellas de Pan">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div id="logo"><a href="index.html"><img src="media/logosinfondo - copia.png" alt="Logo de un gato negro Huellas de Pan"></a><p>Huellas de Pan</p></div>
+        <nav id="headerlist">
+            <ul class="headeritems">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="carta.html">Carta</a></li>
+                <li><a href="sobrenosotros.html">Sobre nosotros</a></li>
+                <li><a href="contacto.html" class="boton"><div class="buttonimg"><img class="icono" src="media/black_cat_icon_177458.png" alt="logo de la cara de un gato negro"></div><p>Contacto</p></a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+<!-- MAIN ------------------------------------------------------------------ -->
+
+
+        <main>
+            <div class="formulario">
+                <h1> FORMULARIO DE CONTACTO</h1> 
+            <form action="procesar.php" method="post" name="formulariocontacto" >
+                <table width=auto class="formulariocols">
+                    <tr>
+                        <td><label for="nombrecontacto">Nombre: <span>*</span></label></td>
+                        <td><input type="text" name="nombrecontacto" id="nombrecontacto" placeholder="Nombre" required></td>
+                    </tr>
+                    
+                    <tr>
+                        <td><label for="apellidoscontacto">Apellidos: <span>*</span></label></td>
+                        <td><input type="text" name="apellidoscontacto" id="apellidoscontacto" placeholder="Apellidos" required></td>
+                    </tr>
+                    
+                    <tr>
+                        <td><label for="emailcontacto">Email: <span>*</span></label></td>
+                        <td><input type="email" name="emailcontacto" id="emailcontacto" placeholder="Email" required></td>
+                    </tr>
+
+                    <tr>
+                        <td><label for="tlfcontacto">Teléfono: <span>*</span></label></td>
+                        <td><input type="tel" name="tlfcontacto" id="tlfcontacto" placeholder="Teléfono" required></td>
+                    </tr>
+
+                    <tr>
+                        <td><label for="comentariocontacto">Mensaje: <span>*</span></label></td>
+                        <td><textarea name="comentariocontacto" id="comentariocontacto" placeholder="Escriba aquí su consulta" rows="6" required></textarea></td>
+                    </tr>
+
+                    <tr>
+                        
+                        <td colspan="2">
+                            <input type="submit" value="Enviar" name="enviar">
+                            <input type="reset" value="Borrar" name="borrar">
+                        </td>
+                    </tr>
+
+                </table>
+            </form>
+            </div>
+        </main>
+        
+
+
+<!-- FOOTER ------------------------------------------------------------------------- -->
+
+
+
+        <footer id="piepag">
+
+            <div class="mapaweb">
+            <h4> MAPA WEB </h4>
+            <ul >
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="carta.html">Carta </a></li>
+                <li><a href="sobrenosotros.html">Sobre nosotros </a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+            </div>
+
+            <div class="ubicacion">
+            <h4> UBICACIÓN </h4>
+            <address> Calle Gran Vía de Colón, 38 <br/>
+            18010 Granada, Andalucía, España</address>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d794.712265085138!2d-3.600299430323315!3d37.180057898258795!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd71fcc043337333%3A0x70b2726eb92b71e9!2sC.%20Gran%20V%C3%ADa%20de%20Col%C3%B3n%2C%2038%2C%20Centro%2C%2018010%20Granada!5e0!3m2!1ses!2ses!4v1760959149944!5m2!1ses!2ses" width="300" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="footerfoto">
+                <h3>Horarios:</h3>
+                <p><b>Lunes a viernes: </b> 10:00 - 13:30 / 17:00 - 20:00</p>
+                <p><b>Sábado: </b> 10:00 - 13:30</p>
+                <img src="media/logosinfondo.png" alt="logogatogrande">
+
+                <p>&copy; 2025 Huellas de Pan S.L.</p>
+            </div> 
+
+        </footer>
+
+    
+
+
+</body>
+</html>

@@ -1,0 +1,301 @@
+
+        /* AJUSTE GENERAL HEADER -------------------------------------------------------- */
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        
+        }
+        @font-face {
+            font-family: "ppal";
+            src: url(../tipografias/chetta_vissto/ChettaVissto.ttf);}
+        @font-face{
+            font-family: "titulos";
+            src: url(../tipografias/caviar_dreams/CaviarDreams_Bold.ttf);
+           
+        }
+
+        html, body{
+            height: 100%;
+        }
+
+        body{
+            
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        main {
+            flex: 1;
+            background: url(../media/fondotrans.png);
+            font-family: "titulos", Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px 0 30px;
+        }
+
+        header{
+            font-family: "ppal";
+            width: 100vw;
+            height: auto;
+            background-color: #914f1e;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+            border-bottom: 5px solid #B5C18E;
+            
+        }
+
+        /* AJUSTES DEL LOGO ----------------------------------------------------------------- */
+        #logo{
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            background-color: #f7dcb9 ;
+            padding: 3px 10px;
+            border: 8px;
+            border-radius: 2%;
+            height: fit-content;
+            box-shadow: 5px 5px 2px 0 #5a2c0d;
+            margin: 8px 0;
+
+        }
+
+        #logo p{
+
+        font-size: 1.4rem;
+        color: #5a2c0d;
+        margin: 0;
+        line-height: 1;
+
+        }
+        
+        #logo img{
+            width: 30px;
+            margin-right: 2px;
+            border-radius: 5%;
+        }
+
+      /* AJUSTES DEL NAV ---------------------------------------------------------------- */
+        nav ul{
+            list-style: none;
+            display: flex;
+            gap: 25px; 
+            margin: 0;
+            padding: 0;
+            align-items: center;
+        }
+
+       
+        nav a {
+            text-decoration: none; 
+            color: #f7dcb9; 
+            font-size: 1.3rem;
+            font-weight: 500;
+            transition: all 0.3s ease; 
+            padding: 8px 14px;
+            border-radius: 6px;
+        }     
+        
+       
+        nav a:hover {
+            background-color: rgba(247, 220, 185, 0.9);
+            color: #5a2c0d;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+        }
+
+ 
+        nav a.active {
+            background-color: #f7dcb9;
+            color: #5a2c0d;
+        }
+
+        /* BOTON DE CONTACTO --------------------------------------------------------------- */
+.boton {
+    border-radius: 8px;
+    padding: 8px 16px;
+    background-color: #F7DCB9;
+    font-family: "ppal";
+    font-size: 1.2rem;
+    border-color: #914f1e;
+    box-shadow: 2px 2px 2px 0 #914f1e;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    color: #5a2c0d;
+}
+
+.boton:hover {
+    transform: translate(-1px, -2px) scale(1.05);
+    color: #914f1e;
+    box-shadow: 2px 2px 2px 0 #532a0b;
+}
+
+.icono {
+    width: 20px;
+}
+
+.buttonimg {
+    margin-right: 4px;
+    margin-top: 4px;
+}
+
+.boton p {
+    padding-top: 2px;
+    margin: 0;
+}
+        /* MAIN ------------------------------------------------------------------- */
+        
+    
+        .formulario h1 {
+            font-family: "titulos";
+            margin-bottom: 20px;
+            font-size: 2.5rem;
+            color: #5a2c0d;
+            text-shadow: 1px 1px 2px rgba(255,255,255,0.6);
+            text-align: center;
+            }
+
+        .formulario {
+            background-color: rgba(181, 193, 142, 0.9);
+            padding: 30px 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+            transition: transform 0.3s ease;
+            width: 90%;
+            max-width: 800px;
+}
+        .formulario:hover {
+            transform: translateY(-3px);
+            
+        }
+
+
+        .formulario span{
+            color: rgb(217, 71, 71);
+        }
+
+        
+        .formulariocols td {
+            padding: 8px 5px;
+            font-size: 1.2rem;
+            color: #4a3b24;
+        }
+        .formulariocols input,
+        .formulariocols textarea {
+            border: 1px solid #bcae8a;
+            border-radius: 6px;
+            padding: 8px 12px;
+            font-family: "titulos", Arial, Helvetica, sans-serif;
+            font-size: 1rem;
+            width: 100%;
+            transition: all 0.3s ease;
+        }
+
+        
+        input[type="submit"],
+        input[type="reset"] {
+            background-color: #914f1e;
+            color: #f7dcb9;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-family: "titulos", Arial, Helvetica, sans-serif;
+            font-size: 1rem;
+            margin-top: 8px;
+            margin-right: 10px;
+            transition: all 0.3s ease;
+        }
+
+        input[type="submit"]:hover,
+        input[type="reset"]:hover {
+            background-color: #b86d38;
+            transform: scale(1.05);
+        }
+
+
+
+        /* FOOTER -------------------------------------------------------------------------- */
+
+       #piepag{
+            background-color: #3b1a03;
+             font-family: "titulos", Arial, sans-serif;
+            color: #f7dcb9;
+            display: flex;
+            width: 100%;
+            text-align: center;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-items: flex-start;
+            padding: 30px 20px;
+            border-top: 5px solid #B5C18E;
+            box-shadow: inset 0 4px 10px rgba(0,0,0,0.4);
+}
+        #piepag h4,
+        #piepag h3 {
+        color: #f7dcb9;
+        margin-bottom: 10px;
+        font-family: "titulos", Arial, Helvetica, sans-serif;
+        letter-spacing: 1px;
+        }
+
+        #piepag ul {
+        list-style: none;
+        padding: 0;
+        }   
+
+         .mapaweb ul{
+            list-style: none;
+        }
+
+        .mapaweb a{
+            text-decoration: none;
+            color: #f7dcb9; 
+        }
+
+        #piepag li {
+        text-align: left;
+        margin-bottom: 6px;
+        transition: color 0.3s ease;
+        cursor: pointer;
+        }
+
+        #piepag li:hover {
+        color: #b5c18e;
+        }
+
+        #piepag address {
+        font-style: normal;
+        line-height: 1.5;
+        margin-bottom: 10px;
+        }
+
+        .ubicacion iframe {
+        border-radius: 6px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+        max-width: 100%;
+    }
+
+        .footerfoto {
+        text-align: center;
+        }
+
+        .footerfoto img {
+        width: 250px;
+        height: auto;
+        margin-top: 10px;
+        border-radius: 6px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+        background-color: #f7dcb9;
+        }
